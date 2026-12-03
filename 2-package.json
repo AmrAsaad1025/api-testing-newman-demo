@@ -1,0 +1,12 @@
+{
+  "name": "api-testing-newman-demo",
+  "version": "1.0.0",
+  "description": "REST API test suite (Postman collection run with Newman) against the Restful-Booker public API, with CI.",
+  "private": true,
+  "scripts": {
+    "test": "newman run collections/restful-booker.postman_collection.json -e environments/restful-booker.postman_environment.json --reporters cli,junit --reporter-junit-export reports/junit.xml"
+  },
+  "devDependencies": {
+    "newman": "^6.2.1"
+  }
+}
